@@ -1,0 +1,15 @@
+# 比べる「元」: 固定 commit の config.yaml と同じ元ファイルを、静的な TTF だけ組む
+# （元の config.yaml は OTF・Variable も作るが、比べるのは TTF の静的版だけでよい）
+sources:
+  - LINESeedJP-Thin.glyphspackage
+  - LINESeedJP-Regular.glyphspackage
+  - LINESeedJP-Bold.glyphspackage
+  - LINESeedJP-ExtraBold.glyphspackage
+familyName: LINE Seed JP
+autohintTTF: false
+autohintOTF: false
+buildVariable: false
+buildOTF: false
+buildWebfont: false
+buildSmallCap: false
+outputDir: ../../../ref

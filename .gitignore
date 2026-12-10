@@ -1,0 +1,10 @@
+build/work/
+dist/
+__pycache__/
+.venv/
+.venv/
+dist/
+work/
+.venv-gftools/
+.venv-qa/
+.playwright-mcp/

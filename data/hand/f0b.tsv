@@ -1,0 +1,20 @@
+glyph	category	status	template	points	mism_Thin	mism_Regular	mism_Bold	mism_ExtraBold	ip	fit	blob	slits	cand	trace
+uni723E	kanji_other	cut	Regular	297->505	0.258	0.032	0.018	0.019			0	2	0	
+uni6F0F	joyo	fit	Regular	228->313	0.030	0.007	0.008	1.260		ExtraBold: ExtraBold: 切り口が塊の外を通る	155	0	0	
+uni6060	kanji_other	fit	Regular	159->183	0.057	0.021	1.293	0.017		Bold: 崩れを避けるため当てはめ	105	0	6	
+uni7667	kanji_other	fit	Regular	296->379	0.049	0.027	0.000	1.282		ExtraBold: ExtraBold: 継ぎ目の数が合わない（4 つ以上の部品が 1 か所で接する等）	97	0	0	
+uni8E76	kanji_other	fit	Thin	265->356	0.215	0.057	0.002	1.960		ExtraBold: ExtraBold: 継ぎ目の数が合わない（4 つ以上の部品が 1 か所で接する等）	125	0	2	
+uni8EC0	kanji_other	fit	Regular	175->184	0.000	0.008	0.683	1.040		Bold: 崩れを避けるため当てはめ / ExtraBold: 崩れを避けるため当てはめ	229	0	9	
+uni6383	joyo	fit	Regular	178->214	1.719	0.766	0.579	0.508		Bold: 崩れを避けるため当てはめ	0	2	6	
+uni7DAC	kanji_other	fit	Regular	293->385	0.104	0.066	3.152	4.110		ExtraBold: ExtraBold: 継ぎ目の数が合わない（4 つ以上の部品が 1 か所で接する等）	11	1	0	
+uni7CDC	kanji_other	fit	Regular	295->337	0.234	0.042	0.336	0.003		Bold: 崩れを避けるため当てはめ	0	1	6	
+uni5C07	kanji_other	fit	Regular	194->241	0.096	0.101	0.301	0.005		Bold: 崩れを避けるため当てはめ	0	2	6	
+uni7627	kanji_other	fit	Thin	211->253	0.046	0.038	0.326	0.041		Bold: 崩れを避けるため当てはめ	9	0	6	
+uni8461	kanji_other	fit	Regular	199->266	8.938	0.029	0.002	0.006		Thin: 崩れを避けるため当てはめ	2	1	8	
+uni5BDB.vari2	unencoded	fit	Regular	173->209	0.010	0.012	0.659	0.007		Bold: 崩れを避けるため当てはめ	14	1	6	
+uni6F3F	kanji_other	fit	Regular	273->390	0.107	0.067	0.437	0.009		Bold: 崩れを避けるため当てはめ	1	3	6	
+uni5F87	kanji_other	fit	Thin	117->168	0.068	0.026	0.325	0.002		Bold: 崩れを避けるため当てはめ	0	0	6	
+uni7658	kanji_other	fit	Regular	227->266	0.111	0.016	0.387	0.000		Bold: 崩れを避けるため当てはめ	9	1	6	
+uni8107	joyo	fit	Regular	215->322	0.184	0.101	0.304	0.008		Bold: 崩れを避けるため当てはめ	2	4	6	
+uni4FB5	joyo	fit	Regular	155->193	0.069	0.033	0.218	0.003		Bold: 崩れを避けるため当てはめ	30	1	6	
+uni5B9D	joyo	fit	Regular	112->125	0.005	0.004	0.003	0.249		ExtraBold: ExtraBold: 切ったら部品 2 が無い	1	0	0	
